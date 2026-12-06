@@ -8,6 +8,7 @@ A Discord bot for managing systemd services on Linux servers directly from Disco
 * **Start Services** — Start a systemd service
 * **Stop Services** — Stop a systemd service
 * **Restart Services** — Restart a systemd service
+* **Git Pull Code** — Pull latest code from git remote server
 * **Service Logs** — View recent logs of a service
 * **Service Selection** — Select services using Discord's built-in dropdown menus
 * **Slash Commands** — Manage services using simple Discord slash commands
@@ -20,11 +21,11 @@ A Discord bot for managing systemd services on Linux servers directly from Disco
 * **`start`** — Start a service
 * **`restart`** — Restart a service
 * **`stop`** — Stop a service
+* **`git-pull`** — Pull latest code from a git remote server
 * **`logs`** — View logs of a specific service
 * **`ping`** — Check chatbot connectivity status
 * **`clear`** — Clear recent messages by chatbot
 * **`about`** — Shows information about the bot itself
-
 
 ## Service Naming Convention
 
@@ -47,7 +48,6 @@ user-api.service
 Services that do not start with `user-` or contain `@` are ignored by the bot.
 
 > **Important:** If a service does not follow the `user-` naming convention, it will not be discovered by the bot.
-
 
 ## Setup
 
@@ -119,7 +119,3 @@ Services that do not start with `user-` or contain `@` are ignored by the bot.
 ## Running the Application
 
 Once setup is verified, `main.py` can be started through `systemd` to start the Discord systemd manager.
-
----
-
-**Made by hackerskill**
