@@ -1,19 +1,17 @@
 # discord-systemd-manager
 A Discord bot for managing systemd services on Linux servers directly from Discord.
 
+## Description
+A Discord bot for managing systemd services on Linux servers directly from Discord. Runs directly on top of a server and manages it using standard systemd command ran using subprocess in python.
+
 ## Features
 
-* **Automatic Service Discovery** — Automatically detects systemd services following the `user-` naming convention
-* **Service Status** — Check current status of a service
-* **Start Services** — Start a systemd service
-* **Stop Services** — Stop a systemd service
-* **Restart Services** — Restart a systemd service
-* **Git Pull Code** — Pull latest code from git remote server
-* **Service Logs** — View recent logs of a service
-* **Service Selection** — Select services using Discord's built-in dropdown menus
-* **Slash Commands** — Manage services using simple Discord slash commands
-* **Systemd Integration** — Uses `systemctl` and `journalctl` to interact directly with systemd
-* **Bot Information** — View information about the systemd manager bot
+1. Automatic Service Discovery Automatically detects systemd services following the `user-` naming convention
+2. See current status of any service running
+3. Allows features like starting, stoping or restarting service
+4. Fetch latest code directly from git remote server and restart service
+5. View recent logs of a service, automatically truncated to avoid hitting discord rate limits
+6. Uses native UI to integrate into slash commands
 
 ## Slash Commands
 * **`services`** — Fetches a list of all services on the server
